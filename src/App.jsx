@@ -22,14 +22,14 @@ const App = () => {
   return (
     <div className="h-screen w-full bg-black py-2 flex flex-col justify-around">
 
-      <div className="w-full flex flex-wrap justify-between px-2">
+      <div className="w-full h-[88%] flex flex-wrap justify-between px-2">
         {
-          (userData = Gal.map((ele, idx) => {
+          ( userData = Gal.map((ele, idx) => {
             return (
               <a key={idx} href={ele.url} target="_blank">
                 <div>
 
-                  <div className="h-49 w-88 rounded-lg overflow-hidden">
+                  <div className="h-45 w-88 rounded-lg overflow-hidden">
                     <img
                       className="h-full w-full object-cover"
                       src={ele.download_url}
